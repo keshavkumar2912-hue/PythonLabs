@@ -26,3 +26,4 @@ if __name__ == "__main__":
   com1.config()
   print(Computer.brand)
   print(Computer.info())
+  print(Computer.go_to_bytes(1))
