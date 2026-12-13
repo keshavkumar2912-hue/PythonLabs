@@ -25,3 +25,4 @@ if __name__ == "__main__":
   com1 = Computer("5","15GB","6TB")
   com1.config()
   print(Computer.brand)
+  print(Computer.info())
